@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Capolavoro Siviglia - Le Setas</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .row {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .video-box {
+        width: 500px;
+        height: 300px;
+        overflow: hidden;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .video-box video {
+        transform: rotate(-90deg);
+        width: 300px;
+        height: auto;
+        pointer-events: none;
+      }
+    </style>
+  </head>
+
+  <body id="bodySetas">
+    <div class="overlay"></div>
+    <nav class="navbar-place">
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="luoghi.html" class="active">Luoghi</a>
+        <a href="vita.html">Esperienza</a>
+        <a href="galleria.html">Galleria</a>
+      </div>
+
+      <div class="header-logos">
+        <div class="logos">
+          <a href="https://www.iisslfb.edu.it/"
+            ><img src="scuola.jpg" width="40px" alt="Logo scuola" />
+          </a>
+        </div>
+        <div class="logos">
+          <a href="https://www.carlosveducation.es/it/homepage/"
+            ><img src="carlosV.png" width="40px" alt="Logo scuola Carlos V" />
+          </a>
+        </div>
+        <div class="logos">
+          <a href="https://european-union.europa.eu/"
+            ><img src="europa.jpeg" width="40px" alt="Logo europa" />
+          </a>
+        </div>
+      </div>
+    </nav>
+    <nav class="navbar-cat">
+      <div class="nav-links2">
+        <a href="cattedrale.html">Cattedrale</a>
+        <a href="plaza.html">Plaza de Espana</a>
+        <a href="alcaraz.html">Alcaraz</a>
+        <a href="setas.html" class="active">Le Setas</a>
+        <a href="acquario.html">Acuario De Sevilla</a>
+        <a href="torre.html">Torre dell'Oro</a>
+      </div>
+    </nav>
+    <div class="container-place">
+      <div class="col-left">
+        <h1 class="h1-place">Metropol Parasol (Las Setas)</h1>
+
+        <p>
+          Las Setas è una struttura moderna nel centro di Siviglia. Si trova in
+          Plaza de la Encarnación ed è uno dei punti più riconoscibili della
+          città.
+        </p>
+
+        <p>
+          È stata progettata dall’architetto Jürgen Mayer. La forma ricorda dei
+          funghi giganti, da qui il nome “Setas”. È fatta in legno ed è una
+          delle strutture in questo materiale più grandi al mondo.
+        </p>
+
+        <p>
+          Il progetto ha cambiato completamente la piazza. Prima era uno spazio
+          vuoto, poi sono stati trovati anche resti romani durante gli scavi.
+          Per questo sotto c’è un piccolo museo archeologico.
+        </p>
+
+        <p>
+          Dentro trovi anche il mercato di Encarnación. È semplice, con prodotti
+          locali, tapas e piccole bancarelle. Non è turistico in modo forzato, è
+          ancora abbastanza vissuto.
+        </p>
+
+        <p>
+          Sopra c’è la passerella panoramica. È fatta a onde e si sale con
+          ascensore. Da lì vedi tutta Siviglia: i tetti, le chiese e le strade
+          che si incrociano senza ordine preciso.
+        </p>
+
+        <div class="row">
+          <div class="video-box">
+            <video autoplay muted loop>
+              <source src="videoSetas.mp4" type="video/mp4" />
+            </video>
+          </div>
+
+          <img
+            src="SIVIGLIA 29.jpeg"
+            style="
+              border-radius: 20px;
+              width: 400px;
+              height: 300px;
+              object-fit: cover;
+              margin-right: 0;
+            "
+          />
+        </div>
+
+        <p>
+          La sensazione è diversa rispetto ai monumenti storici. Qui è tutto più
+          moderno, linee pulite e spazi aperti. Però funziona bene nel contesto
+          della città.
+        </p>
+
+        <p>
+          Di sera si accende tutto e cambia atmosfera. Le luci rendono la
+          struttura quasi “fluida”. Molti si fermano solo per fare foto o stare
+          un po’ lì sopra.
+        </p>
+
+        <p>
+          Non è un posto antico, ma è diventato comunque simbolo di Siviglia. Un
+          po’ discusso all’inizio, ora è parte normale della città.
+        </p>
+      </div>
+
+      <div class="col-right">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d775.3251592389184!2d-5.992132805855105!3d37.393273814416425!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd126c05109a541f%3A0xbda4ae6de1fed2c4!2sMetropol%20Parasol%20o%20Setas!5e1!3m2!1sit!2sit!4v1777296580119!5m2!1sit!2sit"
+          width="100%"
+          height="560"
+          style="border: 0; border-radius: 20px"
+          loading="lazy"
+        >
+          referrerpolicy="no-referrer-when-downgrade"></iframe
+        >
+        <img src="SIVIGLIA 33.jpeg" style="height: 280px" />
+      </div>
+    </div>
+  </body>
+</html>

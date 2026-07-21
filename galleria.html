@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Capolavoro Siviglia - Galleria</title>
+  </head>
+  <body id="bodyGalleria">
+    <nav class="navbar">
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="luoghi.html">Luoghi</a>
+        <a href="vita.html">Esperienza</a>
+        <a href="galleria.html" class="active">Galleria</a>
+      </div>
+
+      <div class="header-logos">
+        <div class="logos">
+          <a href="https://www.iisslfb.edu.it/"
+            ><img src="scuola.jpg" width="40px" alt="Logo scuola" />
+          </a>
+        </div>
+        <div class="logos">
+          <a href="https://www.carlosveducation.es/it/homepage/"
+            ><img src="carlosV.png" width="40px" alt="Logo scuola Carlos V" />
+          </a>
+        </div>
+        <div class="logos">
+          <a href="https://european-union.europa.eu/"
+            ><img src="europa.jpeg" width="40px" alt="Logo europa" />
+          </a>
+        </div>
+      </div>
+    </nav>
+    <center>
+      <div id="container-gallery">
+        <div class="gallery"></div>
+      </div>
+    </center>
+    <script>
+      const gallery = document.querySelector(".gallery");
+      const totale = 65;
+      for (let i = 1; i <= totale; i++) {
+        const img = document.createElement("img");
+        img.src = `SIVIGLIA/img${i}.jpg`;
+        img.classList.add("gallery-img");
+
+        gallery.appendChild(img);
+      }
+    </script>
+  </body>
+</html>

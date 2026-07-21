@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en" dir="auto">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Capolavoro Siviglia - Vita Quotidiana</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .timeline {
+        display: flex;
+        justify-content: space-between;
+        position: relative;
+        margin: 0;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 100%;
+        height: 4px;
+        background: rgb(153, 5, 5);
+        transform: translateY(-50%);
+      }
+
+      .timeline-item {
+        position: relative;
+        width: 150px;
+        text-align: center;
+      }
+
+      .timeline-item::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 13px;
+        height: 13px;
+        background: white;
+        border-radius: 50%;
+        z-index: 2;
+      }
+
+      .timeline-item2::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 25px;
+        height: 25px;
+        background: rgb(153, 5, 5);
+        border-radius: 50%;
+        z-index: 1;
+      }
+
+      .top {
+        margin-bottom: 30px;
+        padding: 8px;
+        font-size: 25px;
+        font-weight: bold;
+        color: white;
+      }
+
+      .container-hotel {
+        border-radius: 15px;
+        background-color: rgba(124, 124, 124, 0.01);
+        backdrop-filter: blur(10px);
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        height: auto;
+      }
+
+      .container-hotel2 {
+        width: 100%;
+        margin: auto;
+        padding: 15px;
+        border-radius: 25px;
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        box-sizing: border-box;
+      }
+
+      .container-hotel3 {
+        border-radius: 15px;
+        background-color: rgba(124, 124, 124, 0.01);
+        backdrop-filter: blur(10px);
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        gap: 10px;
+      }
+
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        justify-content: space-between;
+        gap: 30px;
+      }
+
+      .row.reverse {
+        flex-direction: row-reverse;
+      }
+
+      .school-logo {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+      }
+
+      .logo {
+        max-width: 350px !important;
+        width: 100%;
+        object-fit: contain;
+        box-shadow: none !important;
+      }
+
+      .h3 {
+        font-weight: 400;
+        line-height: 1.8;
+        font-size: 18px;
+        color: black;
+        margin: 0;
+      }
+
+      .container-hotel img,
+      .container-hotel2 img {
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      .tempo-libero {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        margin-top: 20px;
+      }
+
+      /* blocchi testo */
+      .box-text {
+        text-align: center;
+        max-width: 1400px;
+        margin: auto;
+        font-size: 18px;
+        line-height: 28px;
+      }
+
+      .box-content {
+        display: flex;
+        align-items: start;
+        justify-content: center;
+        gap: 40px;
+      }
+
+      .box-content.reverse {
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-direction: row-reverse;
+        gap: 40px;
+      }
+
+      .text-box {
+        flex: 1;
+        display: flex;
+        align-items: center;
+      }
+
+      /* testo */
+      .text {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        max-width: 600px;
+        width: 100%;
+        font-size: 18px;
+        line-height: 28px;
+      }
+
+      .image-box {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .image-box img {
+        width: 100%;
+        max-width: 600px;
+        border-radius: 20px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .image-box2 img,
+      video {
+        width: 250px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      .image-box3 img {
+        margin-right: 10px;
+        width: 370px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      .image-box3 img.wide-img {
+        width: 560px;
+      }
+
+      a {
+        text-decoration-color: rebeccapurple;
+      }
+
+      .place {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+      }
+
+      img:hover,
+      video:hover {
+        transform: scale(1.05);
+      }
+
+      .links-luoghi {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+
+        width: 100%;
+        max-width: 900px;
+        margin: 25px auto;
+
+        padding: 15px;
+        border-radius: 15px;
+      }
+
+      .links-luoghi a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        padding: 12px;
+        text-align: center;
+
+        background: rgba(255, 107, 0, 0.1);
+        border: 1px solid #ff6b00;
+        border-radius: 10px;
+
+        color: #ff6b00;
+        text-decoration: none;
+        font-weight: bold;
+
+        transition: 0.3s;
+      }
+
+      .links-luoghi a:hover {
+        background: #ff6b00;
+        color: white;
+        transform: scale(1.05);
+      }
+
+      @media (max-width: 900px) {
+        .row,
+        .row.reverse {
+          flex-direction: column;
+        }
+
+        .text-box,
+        .image-box {
+          width: 100%;
+        }
+
+        .h3 {
+          font-size: 16px;
+          text-align: center;
+        }
+      }
+    </style>
+  </head>
+  <body id="bodyVita">
+    <nav class="navbar">
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="luoghi.html">Luoghi</a>
+        <a href="vita.html" class="active">Esperienza</a>
+        <a href="galleria.html">Galleria</a>
+      </div>
+
+      <div class="header-logos">
+        <div class="logos">
+          <a href="https://www.iisslfb.edu.it/"
+            ><img src="scuola.jpg" width="40px" alt="Logo scuola" />
+          </a>
+        </div>
+        <div class="logos">
+          <a href="https://www.carlosveducation.es/it/homepage/"
+            ><img src="carlosV.png" width="40px" alt="Logo scuola Carlos V" />
+          </a>
+        </div>
+        <div class="logos">
+          <a href="https://european-union.europa.eu/"
+            ><img src="europa.jpeg" width="40px" alt="Logo europa" />
+          </a>
+        </div>
+      </div>
+    </nav>
+    <div class="container-vita">
+      <h1 id="h1Vita">La mia esperienza a Siviglia</h1>
+      <h2 style="margin-top: 0">
+        Innanzitutto...la partenza &nbsp;&nbsp;(17 Febbraio 2026)
+      </h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-item2">
+            <div class="top"><strong>04:30</strong></div>
+            <div class="bottom">Ritrovo a Galatina in Viale Don Bosco</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-item2">
+            <div class="top"><strong>05:00</strong></div>
+            <div class="bottom">Partenza pullman</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-item2">
+            <div class="top"><strong>07:30</strong></div>
+            <div class="bottom">Arrivo Aeroporto di Bari</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-item2">
+            <div class="top"><strong>10:05</strong></div>
+            <div class="bottom">Decollo volo Ryanair FR1211</div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-item2">
+            <div class="top"><strong>13:15</strong></div>
+            <div class="bottom">Atterraggio a Siviglia e inzio erasmus</div>
+          </div>
+        </div>
+      </div>
+      <h1 style="margin-top: 40px">La nostra residenza</h1>
+      <div class="container-hotel">
+        <div style="padding: 15px">
+          <img src="hotel.jpg" width="500" />
+        </div>
+        <div style="justify-content: center">
+          <h1 style="font-weight: bold; text-align: center">
+            Rudma Los Bermejales
+          </h1>
+          <h3 style="font-weight: normal; line-height: 22px; text-align: start">
+            Rudma Los Bermejales è stata la nostra residenza durante il
+            soggiorno a Siviglia. Si trovava in una zona tranquilla, non troppo
+            lontana dal centro, quindi era comoda per spostarsi ogni giorno. Le
+            stanze erano semplici, ma adatte per il periodo dell’Erasmus. C’era
+            anche una bella vista sulla città, che rendeva piacevole svegliarsi
+            la mattina. Spesso la sera stavamo in una stanza tutti insieme a
+            parlare tra di noi prima di dormire. Per noi era soprattutto un
+            punto di appoggio: tornavamo la sera per riposare dopo le giornate
+            tra scuola e visite.
+          </h3>
+        </div>
+        <div style="padding: 15px">
+          <img src="vista.jpg" width="450" height="320px" />
+        </div>
+      </div>
+      <h1 style="margin-top: 50px">La scuola che ci ha ospitato</h1>
+      <div class="container-hotel2">
+        <div class="row reverse">
+          <div class="image-box school-logo">
+            <img src="CVE-Duocolor-1024x327.png" alt="" class="logo" />
+
+            <h3 class="h3">
+              La scuola che ci ha ospitato durante l’Erasmus è stata la Carlos
+              V, situata a Siviglia. Fin da subito si è vista la differenza
+              rispetto alla scuola a cui sono abituato, sia per l’ambiente che
+              per il modo di fare lezione. Le attività erano più pratiche e meno
+              teoriche. Si lavorava spesso in gruppo e si parlava molto,
+              soprattutto per confrontarsi e collaborare con gli altri. Questo
+              rendeva le lezioni meno pesanti e più coinvolgenti. Col passare
+              dei giorni è diventato tutto più naturale.
+            </h3>
+          </div>
+
+          <div class="image-box">
+            <img src="SIVIGLIA 70.jpeg" alt="" />
+          </div>
+        </div>
+        <div class="row">
+          <div class="image-box">
+            <img src="SIVIGLIA 7.jpeg" alt="" />
+          </div>
+
+          <div class="text-box">
+            <h3 class="h3">
+              Gli orari cambiavano tra la prima e la seconda settimana. Nella
+              prima settimana le lezioni si svolgevano nel pomeriggio, dalle 16
+              alle 20, mentre nella seconda settimana la mattina, dalle 8 alle
+              12. Questo permetteva di organizzare la giornata tra scuola e
+              visite della città. In generale, la Carlos V è stata una scuola
+              accogliente e ben organizzata. Mi ha dato la possibilità di vivere
+              un modo diverso di studiare e di relazionarmi con persone nuove,
+              rendendo l’esperienza più completa.
+            </h3>
+          </div>
+        </div>
+      </div>
+      <h1 style="margin-top: 50px">E nel tempo libero?</h1>
+      <div class="tempo-libero">
+        <div class="box-text">
+          <p>
+            Durante il tempo libero, soprattutto nella seconda settimana,
+            avevamo la possibilità di vivere davvero la città di Siviglia. Dopo
+            le lezioni uscivamo quasi sempre insieme e approfittavamo del tempo
+            libero per girare e visitare diversi luoghi importanti della città,
+            come quelli presenti nella sezione dedicata ai luoghi visitati.
+          </p>
+        </div>
+        <div class="box-content">
+          <div class="text">
+            <h3>Luoghi visitati</h3>
+
+            <p>
+              Abbiamo visitato diversi posti importanti della città, come quelli
+              presenti nella sezione dedicata ai luoghi visitati.
+            </p>
+
+            <div class="links-luoghi">
+              <a href="alcaraz.html">Alcázar</a>
+              <a href="cattedrale.html">Cattedrale</a>
+              <a href="setas.html">Le Setas</a>
+              <a href="plaza.html">Plaza de Espana</a>
+              <a href="acquario.html">Acquario</a>
+              <a href="torre.html">Torre dell'Oro</a>
+            </div>
+
+            <p>
+              ma anche molte altre zone semplicemente camminando per la città.
+            </p>
+          </div>
+          <div class="image-box2">
+            <div class="place">
+              <img src="bola.JPG" alt="" />
+              <img src="torre4.JPG" alt="" />
+              <video muted autoplay loop>
+                <source src="alcaraz2.mp4" />
+              </video>
+              <img src="cattedrale.jpg" alt="" />
+              <img src="setas.jpg" alt="" />
+              <img src="alcaraz.jpg" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <div class="box-content reverse">
+          <div class="image-box2">
+            <div class="place">
+              <img src="cibo1.jpg" alt="" />
+              <video muted autoplay loop>
+                <source src="taverna.mp4" />
+              </video>
+              <img src="cibo4.jpg" height="445" />
+              <img src="cibo3.jpg" alt="" />
+              <video muted autoplay loop>
+                <source src="aperitivo.mp4" />
+              </video>
+              <img src="cibo2.jpg" alt="" />
+            </div>
+          </div>
+
+          <div class="text">
+            <h3>Serate e locali</h3>
+            <p>
+              La sera uscivamo spesso. Un giorno abbiamo passato tutto il
+              pomeriggio e tutta la sera in un centro commerciale grandissimo,
+              facendo shopping e godendoci anche il bar del posto che si
+              affacciava su una piscina gigantesca ma soprattutto stupenda.
+            </p>
+
+            <p>
+              Mentre un' altra sera siamo andati in un ristorante dove abbiamo
+              provato prodotti tipici locali, come la paella, mentre un’altra
+              sera, essendo sabato, siamo andati anche in una discoteca lungo il
+              fiume. Sono stati momenti diversi dal solito, ma molto divertenti
+              e importanti per il gruppo.
+            </p>
+            <img
+              src="serata.jpg"
+              style="
+                border-radius: 15px;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+                margin-top: 55px;
+              "
+            />
+          </div>
+        </div>
+
+        <div class="box-text">
+          <p>
+            Non si trattava solo di visitare monumenti o locali, ma anche di
+            stare insieme. Passavamo molto tempo a camminare, fermarci nelle
+            piazze e parlare. Anche le cose più semplici sono state quelle che
+            mi sono rimaste di più.
+          </p>
+        </div>
+      </div>
+      <h1 style="margin-top: 50px">In conclusione...</h1>
+      <div class="container-hotel3">
+        <div class="box-text">
+          <p>
+            Questa esperienza Erasmus a Siviglia è stata molto importante per
+            me. Mi ha permesso di vivere per un periodo in un altro paese,
+            conoscere una nuova città e adattarmi a una routine diversa da
+            quella di tutti i giorni.
+          </p>
+        </div>
+
+        <div class="box-text">
+          <p>
+            All’inizio non è stato tutto immediato, soprattutto per l’ambiente
+            nuovo e le persone da conoscere, ma con il passare dei giorni tutto
+            è diventato più naturale.
+          </p>
+        </div>
+
+        <div
+          style="display: flex; flex-direction: row; justify-content: center"
+        >
+          <div class="image-box3">
+            <img src="conclusione1.jpg" alt="" />
+            <img src="conclusione2.jpg" alt="" />
+
+            <img src="SIVIGLIA 3.jpeg" class="wide-img" alt="" />
+          </div>
+        </div>
+
+        <div class="box-text">
+          <p>
+            Ho avuto modo di conoscere altri studenti, lavorare in gruppo e
+            comunicare in un contesto diverso da quello scolastico abituale.
+            Anche i momenti fuori dalla scuola, come le visite, le serate e il
+            tempo libero, sono stati fondamentali per rendere l’esperienza
+            completa.
+          </p>
+        </div>
+
+        <div class="box-text">
+          <p>
+            Alla fine, più dei luoghi visitati o delle attività svolte, quello
+            che mi rimane è l’insieme delle persone incontrate e dei momenti
+            vissuti ogni giorno. È stata un’esperienza che mi ha fatto crescere
+            e che sicuramente non dimenticherò.
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
