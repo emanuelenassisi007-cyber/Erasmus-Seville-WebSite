@@ -38,7 +38,7 @@ https://emanuelenassisi007-cyber.github.io/Erasmus-Seville-WebSite/
 
 ## 📸 Preview
 
-Insert here one or more screenshots of the homepage.
+ima
 
 ---
 
@@ -61,8 +61,8 @@ The project was selected as my final showcase ("Capolavoro") and presented durin
 ├── *.html
 ├── style.css
 ├── script.js
-├── immagini (*.jpg, *.png, *.webp)
-├── video (*.mp4)
+├── immages (*.jpg, *.png, *.webp)
+├── videos (*.mp4)
 └── README.md
 ```
 
