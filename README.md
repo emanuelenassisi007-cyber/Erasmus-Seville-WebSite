@@ -56,13 +56,14 @@ The project was selected as my final showcase ("Capolavoro") and presented durin
 
 ```
 /
-├── /SIVIGLIA
+├── SIVIGLIA/
 ├── index.html
-├── css/
-├── js/
-├── images/
-├── videos/
-└── assets/
+├── *.html
+├── style.css
+├── script.js
+├── immagini (*.jpg, *.png, *.webp)
+├── video (*.mp4)
+└── README.md
 ```
 
 ---
