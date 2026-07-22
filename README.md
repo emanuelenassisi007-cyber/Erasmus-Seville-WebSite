@@ -1,4 +1,4 @@
-# 🇪🇸 Erasmus Sevilla Experience
+# Erasmus Sevilla Experience
 
 A personal website created to tell the story of my Erasmus experience in Seville, Spain.
 
@@ -8,7 +8,7 @@ The website combines storytelling, photography and front-end development to docu
 
 ---
 
-## ✨ Features
+##  Features
 
 - 📱 Fully responsive design
 - 🖼️ Interactive photo gallery
@@ -19,7 +19,7 @@ The website combines storytelling, photography and front-end development to docu
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - HTML5
 - CSS3
@@ -29,21 +29,23 @@ The website combines storytelling, photography and front-end development to docu
 
 ---
 
-## 🌐 Live Demo
+##  Live Demo
 
 https://emanuelenassisi007-cyber.github.io/Erasmus-Seville-WebSite/
 
 
 ---
 
-## 📸 Preview
+##  Preview
 
 ![Anteprima pagina Home](screenshot.png)
 ![Anteprima pagina Luoghi](screenshot2.png)
+![Anteprima pagina Esperienza](screenshot3.png)
+![Anteprima pagina Galleria](screenshot4.png)
 
 ---
 
-## 🎯 Purpose
+##  Purpose
 
 The objective of this project was to combine front-end web development with personal storytelling.
 
@@ -53,7 +55,7 @@ The project was selected as my final showcase ("Capolavoro") and presented durin
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 /
@@ -69,7 +71,7 @@ The project was selected as my final showcase ("Capolavoro") and presented durin
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 - Improve animations
 - Better image optimization
@@ -79,7 +81,7 @@ The project was selected as my final showcase ("Capolavoro") and presented durin
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Emanuele Nassisi**
 
