@@ -38,7 +38,7 @@ https://emanuelenassisi007-cyber.github.io/Erasmus-Seville-WebSite/
 
 ## 📸 Preview
 
-ima
+![Anteprima del sito](screenshot.png)
 
 ---
 
