@@ -64,7 +64,7 @@ The project was selected as my final showcase ("Capolavoro") and presented durin
 ├── *.html
 ├── style.css
 ├── script.js
-├── immages (*.jpg, *.png, *.webp)
+├── images (*.jpg, *.png, *.webp)
 ├── videos (*.mp4)
 └── README.md
 ```
@@ -84,5 +84,3 @@ The project was selected as my final showcase ("Capolavoro") and presented durin
 ##  Author
 
 **Emanuele Nassisi**
-
-GitHub: https://github.com/emanuelenassisi007-cyber
